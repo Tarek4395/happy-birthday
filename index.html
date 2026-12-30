@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كل سنة وإنتي طيبة يا رورو</title>
+<meta name="claude:search" content="صفحة تهنئة عيد ميلاد مرحة بالألوان والبالونات وكلام مصري شعبي. تقدر تفرقع البالونات وتطفي الشمع وتفتح رسايل.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@500;800&display=swap">
+<style>
+:root{--bg:#3b1466;--pink:#ff4f8b;--sun:#ffd23f;--sea:#22d3c5;--cream:#fff8ec}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--cream);font:500 18px/1.9 Cairo,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2,button{font-family:Lalezar,Cairo,sans-serif;font-weight:400}
+section{max-width:560px;margin:auto;padding:40px 20px;position:relative;z-index:1}
+h2{font-size:32px;color:var(--sun);line-height:1.4;margin-bottom:14px}
+button{cursor:pointer;border:0;border-radius:99px;background:var(--pink);color:#fff;font-size:22px;padding:8px 30px;box-shadow:0 5px 0 #a81f52}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#gate{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:20px;position:relative;z-index:4}
+#gate h1{font:400 38px/1.5 Lalezar,Cairo,sans-serif;color:var(--sun)}
+#pw{font:800 22px Cairo,sans-serif;text-align:center;border:4px solid var(--pink);border-radius:99px;padding:8px 20px;width:min(300px,100%)}
+</style>
+<form id="gate">
+  <h1>اكتبي اسم سيدك 😉</h1>
+  <input id="pw" type="password" autocomplete="off" aria-label="كلمة السر">
+  <button>افتحي 🔓</button>
+  <p id="err" aria-live="polite"></p>
+</form>
+<main id="app"></main>
+
+<script>
+const cols=['#ff4f8b','#ffd23f','#22d3c5','#ff8a3d','#8ee04e','#6aa8ff'];
+const pick=()=>cols[Math.random()*cols.length|0];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function confetti(n=80){if(calm)return;for(let i=0;i<n;i++){const c=document.createElement('i');c.className='c';c.style.cssText=`left:${Math.random()*100}vw;background:${pick()};animation-delay:${Math.random()*.8}s`;document.body.append(c);setTimeout(()=>c.remove(),4000)}}
+function balloon(){if(calm||document.hidden||document.querySelectorAll('.b').length>6)return;const b=document.createElement('button');b.className='b';b.ariaLabel='بالونة';b.style.cssText=`left:${Math.random()*82}vw;background:${pick()};animation-duration:${8+Math.random()*6}s`;b.onclick=()=>{b.remove();confetti(20)};b.onanimationend=()=>b.remove();document.body.append(b)}
+setInterval(balloon,1300);balloon();confetti();
+function wire(){
+document.getElementById('blow').onclick=()=>{document.getElementById('flames').textContent='💨';document.getElementById('wish').textContent='آمين! ربنا يحققلك كل اللي في بالك ✨';confetti()};
+document.getElementById('party').onclick=()=>confetti(160);
+}
+const D={"s": "hcfC3TSJkIMLm/ur430VBA==", "i": "/r5wZZg87lUuEq38", "c": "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"};
+const bin=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+document.getElementById('gate').onsubmit=async ev=>{ev.preventDefault();
+const err=document.getElementById('err');
+try{
+const raw=await crypto.subtle.importKey('raw',new TextEncoder().encode(document.getElementById('pw').value.trim()),'PBKDF2',false,['deriveKey']);
+const key=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:bin(D.s),iterations:200000},raw,{name:'AES-GCM',length:256},false,['decrypt']);
+const out=await crypto.subtle.decrypt({name:'AES-GCM',iv:bin(D.i)},key,bin(D.c));
+document.getElementById('app').innerHTML=new TextDecoder().decode(out);
+document.getElementById('gate').remove();wire();confetti(120);
+}catch(x){err.textContent='غلط يا قمر، ركزي 😜'}};
+</script>
+</body>
+</html>
